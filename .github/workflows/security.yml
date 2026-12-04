@@ -1,0 +1,49 @@
+name: Security & Safety Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "0 3 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  python-bandit:
+    name: Python Static Security Analysis (Bandit)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/api
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Install dependencies
+        run: |
+          uv python install 3.12
+          uv sync --dev
+
+      - name: Run Bandit on app/
+        run: uv run bandit -r app -ll
+
+  node-audit:
+    name: Workspace Dependency Audit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Audit dependencies (high+)
+        run: pnpm audit --audit-level=high

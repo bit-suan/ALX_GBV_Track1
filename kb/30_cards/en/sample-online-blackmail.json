@@ -1,0 +1,27 @@
+{
+  "card_id": "card-en-tfgbv-blackmail-sample",
+  "version": 1,
+  "language": "en",
+  "collection": "tfgbv_digital_safety",
+  "risk_tier": "high",
+  "status": "draft",
+  "synthetic_sample": true,
+  "title": "Online blackmail or threats with private images (Draft Sample)",
+  "body": "Do not pay money or send more images. Paying rarely stops demands. If it is safe on your device, keep screenshots of threats or usernames without confronting the person. You can use platform reporting tools to ask for takedowns. Legal outcomes in Ethiopia for image-based abuse vary and require legal advice; Kelal cannot guarantee removal or legal action. You can call 7711 (confirm hours) or browse verified services.",
+  "source_id": "src-unfpa-et-7711",
+  "source_locator": "SRS Section 4.4 FR-40 & Section 24",
+  "owner": "knowledge-lead",
+  "reviewers": [
+    {
+      "role": "gbv_practitioner",
+      "decision": "pending"
+    },
+    {
+      "role": "legal_reviewer",
+      "decision": "pending"
+    }
+  ],
+  "last_verified_date": null,
+  "expires_on": "2027-12-01",
+  "content_sha256": "placeholder-computed-on-approval"
+}

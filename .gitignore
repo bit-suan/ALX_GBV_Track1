@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Build & test outputs
+dist/
+build/
+coverage/
+htmlcov/
+.coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vitest/
+*.tsbuildinfo
+playwright-report/
+test-results/
+
+# Environment & secrets (never commit real .env or keys)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+
+# Local databases & logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# Raw unvetted KB binaries or large local artifacts
+kb/10_raw/*.pdf
+kb/10_raw/*.docx
+kb/10_raw/*.png
+kb/10_raw/*.jpg

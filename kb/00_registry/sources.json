@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "source_id": "src-unfpa-et-7711",
+      "issuing_organisation": "UNFPA Ethiopia",
+      "title": "National hotline for GBV (7711)",
+      "direct_url": "https://ethiopia.unfpa.org/en/node/57553",
+      "source_tier": 1,
+      "jurisdiction": "ET",
+      "publication_date": "Not established—verification required",
+      "access_date": "2026-12-01",
+      "language": "en",
+      "license_terms": "Not established—verification required",
+      "owner": "knowledge-lead",
+      "verification_status": "Pending verification",
+      "expires_on": "2027-06-01"
+    },
+    {
+      "source_id": "src-who-clinical-2019",
+      "issuing_organisation": "WHO / UNFPA / UNHCR",
+      "title": "Clinical management of rape and intimate partner violence survivors",
+      "direct_url": "https://www.un.org/sexualviolenceinconflict/wp-content/uploads/2020/04/9789240001411-eng.pdf",
+      "source_tier": 1,
+      "jurisdiction": "INTL",
+      "publication_date": "2019-01-01",
+      "access_date": "2026-12-01",
+      "language": "en",
+      "license_terms": "CC BY-NC-SA 3.0 IGO",
+      "owner": "clinical-reviewer",
+      "verification_status": "Pending local Ethiopian protocol alignment",
+      "expires_on": "2027-12-01"
+    }
+  ]
+}
