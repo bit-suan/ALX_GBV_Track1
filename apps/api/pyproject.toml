@@ -1,7 +1,7 @@
 [project]
-name = "kelela-api"
+name = "kelal-api"
 version = "0.1.0"
-description = "Kelela shared FastAPI backend, Kelela Connect policy engine, and Kelela Intelligence safety gateway (SRS v3.0)"
+description = "Kelal shared FastAPI backend, Kelal Connect policy engine, and Kelal Intelligence safety gateway (SRS v3.0)"
 requires-python = ">=3.12"
 dependencies = [
   "fastapi>=0.115.0,<1.0.0",

@@ -1,4 +1,4 @@
-FROM node:22-alpine
+﻿FROM node:26-alpine
 
 WORKDIR /app
 
@@ -16,3 +16,4 @@ COPY apps/web ./apps/web
 EXPOSE 5173
 
 CMD ["pnpm", "--filter", "@kelela/web", "dev", "--host", "0.0.0.0"]
+
