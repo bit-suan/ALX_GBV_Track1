@@ -1,7 +1,8 @@
 import pytest
+from fastapi.testclient import TestClient
+
 from app.domain.enums import ActorRole, CanonicalReferralState
 from app.domain.state_machine import TransitionValidationError, validate_referral_transition
-from fastapi.testclient import TestClient
 
 
 @pytest.mark.parametrize(

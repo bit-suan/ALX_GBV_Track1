@@ -1,22 +1,25 @@
 {
-  "name": "kelal-monorepo",
-  "version": "0.1.0",
-  "private": true,
-  "description": "Kelal — Survivor-controlled GBV information, support and referral platform (SRS v3.0 prototype baseline)",
-  "packageManager": "pnpm@10.0.0",
-  "engines": {
-    "node": ">=20.0.0"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild"
-    ]
-  },
-  "scripts": {
-    "dev:web": "pnpm --filter @kelal/web dev",
-    "build": "pnpm -r build",
-    "typecheck": "pnpm -r typecheck",
-    "lint": "pnpm -r lint",
-    "test": "pnpm -r test"
-  }
+    "name":  "kelal-monorepo",
+    "version":  "0.1.0",
+    "private":  true,
+    "description":  "Kelal â€” Survivor-controlled GBV information, support and referral platform (SRS v3.0 prototype baseline)",
+    "packageManager":  "pnpm@10.0.0",
+    "engines":  {
+                    "node":  "\u003e=20.0.0"
+                },
+    "scripts":  {
+                    "dev:web":  "pnpm --filter @kelal/web dev",
+                    "build":  "pnpm -r build",
+                    "typecheck":  "pnpm -r typecheck",
+                    "lint":  "pnpm -r lint",
+                    "test":  "pnpm -r test"
+                },
+    "pnpm":  {
+                 "onlyBuiltDependencies":  [
+                                               "esbuild"
+                                           ],
+                 "overrides":  {
+                                   "tinypool":  "^2.1.1"
+                               }
+             }
 }
