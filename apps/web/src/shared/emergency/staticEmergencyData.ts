@@ -10,7 +10,7 @@ export interface StaticEmergencyContact {
 }
 
 export const STATIC_EMERGENCY_NOTICE =
-  "Kelal does not monitor, track, dispatch, or contact anyone on your behalf. " +
+  "Kelela does not monitor, track, dispatch, or contact anyone on your behalf. " +
   "No location or login is needed here.";
 
 export const STATIC_EMERGENCY_FALLBACK =

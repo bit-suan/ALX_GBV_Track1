@@ -7,7 +7,7 @@ GENERIC_EMERGENCY_FALLBACK = (
     "Go to the nearest hospital or police unit, or tell a trusted person in words you choose."
 )
 HONEST_NON_MONITORING_NOTICE = (
-    "Kelal does not monitor, track, dispatch, or contact anyone on your behalf. "
+    "Kelela does not monitor, track, dispatch, or contact anyone on your behalf. "
     "No location or login is required on this page."
 )
 

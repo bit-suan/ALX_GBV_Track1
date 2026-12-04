@@ -5,7 +5,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    """Environment-driven configuration for Kelal API (NFR-01, NFR-10, NFR-13)."""
+    """Environment-driven configuration for Kelela API (NFR-01, NFR-10, NFR-13)."""
 
     model_config = SettingsConfigDict(
         env_file=".env",
@@ -13,10 +13,10 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    kelal_env: str = Field(default="development")
-    kelal_synthetic_mode: bool = Field(default=True)
+    kelela_env: str = Field(default="development")
+    kelela_synthetic_mode: bool = Field(default=True)
     database_url: str = Field(
-        default="postgresql+psycopg://kelal_dev:change_me_local_only@localhost:5432/kelal_dev"
+        default="postgresql+psycopg://kelela_dev:change_me_local_only@localhost:5432/kelela_dev"
     )
     session_secret_key: str = Field(default="local-dev-session-secret-replace-me")
     csrf_secret_key: str = Field(default="local-dev-csrf-secret-replace-me")

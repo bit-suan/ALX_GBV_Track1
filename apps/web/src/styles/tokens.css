@@ -66,7 +66,7 @@ article {
 }
 
 /* NFR-07: Primary interactive targets >= 44px without fixed height clipping */
-.kelal-btn {
+.kelela-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -83,34 +83,34 @@ article {
   cursor: pointer;
 }
 
-.kelal-btn--primary {
+.kelela-btn--primary {
   background: var(--primary);
   color: var(--primary-text);
 }
 
-.kelal-btn--secondary {
+.kelela-btn--secondary {
   background: var(--surface);
   color: var(--text);
   border-color: var(--border);
 }
 
-.kelal-btn--emergency {
+.kelela-btn--emergency {
   background: var(--emergency);
   color: var(--emergency-text);
 }
 
-.kelal-btn--exit {
+.kelela-btn--exit {
   background: var(--exit-bg);
   color: var(--exit-text);
 }
 
-.kelal-header {
+.kelela-header {
   background: var(--surface);
   border-bottom: 1px solid var(--border);
   padding: 0.75rem 1rem;
 }
 
-.kelal-header__inner {
+.kelela-header__inner {
   max-width: 60rem;
   margin: 0 auto;
   display: flex;
@@ -120,13 +120,13 @@ article {
   gap: 0.75rem;
 }
 
-.kelal-shell {
+.kelela-shell {
   max-width: 60rem;
   margin: 0 auto;
   padding: 1.25rem 1rem 3rem;
 }
 
-.kelal-card {
+.kelela-card {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -134,7 +134,7 @@ article {
   margin-block: 1rem;
 }
 
-.kelal-badge {
+.kelela-badge {
   display: inline-block;
   padding: 0.15rem 0.5rem;
   border: 1px solid var(--border);
@@ -143,7 +143,7 @@ article {
   font-weight: 600;
 }
 
-.kelal-nav-list {
+.kelela-nav-list {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
@@ -153,9 +153,9 @@ article {
 }
 
 @media (forced-colors: active) {
-  .kelal-btn,
-  .kelal-card,
-  .kelal-badge {
+  .kelela-btn,
+  .kelela-card,
+  .kelela-badge {
     border: 2px solid ButtonText;
   }
 

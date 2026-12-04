@@ -36,7 +36,7 @@ def query_assistant(payload: AssistantQueryRequest) -> AssistantQueryResponse:
     return AssistantQueryResponse(
         stateless=True,
         program_disclosure=(
-            "Kelal's guide is a computer program, not a human counsellor or emergency service, "
+            "Kelela's guide is a computer program, not a human counsellor or emergency service, "
             "and it can make mistakes. Do not share names or phone numbers."
         ),
         show_emergency_panel=emergency_triggered,

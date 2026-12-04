@@ -1,5 +1,5 @@
 import { Link, Outlet } from "react-router-dom";
-import { AccessibleButton } from "@kelal/ui";
+import { AccessibleButton } from "@kelela/ui";
 
 export interface AccessLayoutProps {
   onQuickExit?: () => void;
@@ -18,17 +18,17 @@ export function performQuickExit(redirectFn?: (url: string) => void): void {
 export function AccessLayout({ onQuickExit }: AccessLayoutProps) {
   return (
     <>
-      <header className="kelal-header">
+      <header className="kelela-header">
         <a href="#main-content" className="skip-link visually-hidden">
           Skip to main content
         </a>
-        <div className="kelal-header__inner">
+        <div className="kelela-header__inner">
           <div>
-            <strong>Kelal Access</strong>
+            <strong>Kelela Access</strong>
           </div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
             {/* FR-25: Consistent Help in the exact same position on every screen */}
-            <Link to="/emergency" className="kelal-btn kelal-btn--emergency">
+            <Link to="/emergency" className="kelela-btn kelela-btn--emergency">
               Get help now
             </Link>
             {/* FR-02: Discreet quick exit */}
@@ -40,9 +40,9 @@ export function AccessLayout({ onQuickExit }: AccessLayoutProps) {
             </AccessibleButton>
           </div>
         </div>
-        <div className="kelal-header__inner">
+        <div className="kelela-header__inner">
           <nav aria-label="Primary">
-            <ul className="kelal-nav-list">
+            <ul className="kelela-nav-list">
               <li>
                 <Link to="/">Home</Link>
               </li>
@@ -57,11 +57,11 @@ export function AccessLayout({ onQuickExit }: AccessLayoutProps) {
         </div>
       </header>
 
-      <main id="main-content" className="kelal-shell">
+      <main id="main-content" className="kelela-shell">
         <Outlet />
       </main>
 
-      <footer className="kelal-shell" style={{ borderTop: "1px solid var(--border)" }}>
+      <footer className="kelela-shell" style={{ borderTop: "1px solid var(--border)" }}>
         <p>
           <strong>Device privacy note:</strong> Leaving quickly clears session data and replaces
           this tab, but it does not erase browser history, screenshots, network records, or

@@ -18,7 +18,7 @@ const DEFAULT_LABELS: Record<SrsStatus, string> = {
  */
 export function StatusBadge({ status, label }: StatusBadgeProps) {
   return (
-    <span className={`kelal-badge kelal-badge--${status.toLowerCase()}`}>
+    <span className={`kelela-badge kelela-badge--${status.toLowerCase()}`}>
       [{status}] {label ?? DEFAULT_LABELS[status]}
     </span>
   );

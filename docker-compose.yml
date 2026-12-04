@@ -1,18 +1,18 @@
 services:
   db:
     image: pgvector/pgvector:pg16
-    container_name: kelal-db
+    container_name: kelela-db
     restart: unless-stopped
     environment:
-      POSTGRES_USER: ${POSTGRES_USER:-kelal_dev}
+      POSTGRES_USER: ${POSTGRES_USER:-kelela_dev}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_local_only}
-      POSTGRES_DB: ${POSTGRES_DB:-kelal_dev}
+      POSTGRES_DB: ${POSTGRES_DB:-kelela_dev}
     ports:
       - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
     volumes:
-      - kelal_pgdata:/var/lib/postgresql/data
+      - kelela_pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-kelal_dev} -d ${POSTGRES_DB:-kelal_dev}"]
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-kelela_dev} -d ${POSTGRES_DB:-kelela_dev}"]
       interval: 5s
       timeout: 5s
       retries: 10
@@ -21,12 +21,12 @@ services:
     build:
       context: ./apps/api
       dockerfile: Dockerfile
-    container_name: kelal-api
+    container_name: kelela-api
     restart: unless-stopped
     env_file:
       - ./apps/api/.env.example
     environment:
-      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-kelal_dev}:${POSTGRES_PASSWORD:-change_me_local_only}@db:5432/${POSTGRES_DB:-kelal_dev}
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-kelela_dev}:${POSTGRES_PASSWORD:-change_me_local_only}@db:5432/${POSTGRES_DB:-kelela_dev}
       ALLOWED_ORIGINS: http://localhost:5173
     ports:
       - "127.0.0.1:8000:8000"
@@ -43,7 +43,7 @@ services:
     build:
       context: .
       dockerfile: apps/web/Dockerfile
-    container_name: kelal-web
+    container_name: kelela-web
     restart: unless-stopped
     environment:
       VITE_API_BASE_URL: http://localhost:8000/api/v1
@@ -55,4 +55,4 @@ services:
         condition: service_healthy
 
 volumes:
-  kelal_pgdata:
+  kelela_pgdata:

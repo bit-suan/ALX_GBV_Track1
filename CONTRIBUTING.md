@@ -1,6 +1,6 @@
-# Contributing to Kelal
+# Contributing to Kelela
 
-Thank you for contributing to Kelal. Because this platform touches safety-critical gender-based violence (GBV) workflows, every contribution must uphold the safety, privacy, and honesty boundaries defined in **SRS v3.0**.
+Thank you for contributing to Kelela. Because this platform touches safety-critical gender-based violence (GBV) workflows, every contribution must uphold the safety, privacy, and honesty boundaries defined in **SRS v3.0**.
 
 ## Core Rules
 

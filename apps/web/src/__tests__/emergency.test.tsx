@@ -6,7 +6,7 @@ import { EmergencyPage } from "../access/EmergencyPage";
 import { LandingPage } from "../access/LandingPage";
 import { getVisibleEmergencyContacts } from "../shared/emergency/staticEmergencyData";
 
-describe("Kelal Access — Emergency & Safety Controls", () => {
+describe("Kelela Access — Emergency & Safety Controls", () => {
   it("renders persistent Get help now and Leave this page quickly controls on landing", () => {
     render(
       <MemoryRouter initialEntries={["/"]}>
@@ -48,12 +48,12 @@ describe("Kelal Access — Emergency & Safety Controls", () => {
   });
 
   it("clears sessionStorage and replaces location on quick exit (FR-02)", () => {
-    sessionStorage.setItem("kelal_lang", "en");
+    sessionStorage.setItem("kelela_lang", "en");
     const replaceSpy = vi.fn();
 
     performQuickExit(replaceSpy);
 
-    expect(sessionStorage.getItem("kelal_lang")).toBeNull();
+    expect(sessionStorage.getItem("kelela_lang")).toBeNull();
     expect(replaceSpy).toHaveBeenCalledWith("https://www.google.com");
 
     const layoutExitSpy = vi.fn();

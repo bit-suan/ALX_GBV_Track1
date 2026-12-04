@@ -1,4 +1,4 @@
-# Kelal Intelligence Knowledge Base (`kb/`)
+# Kelela Intelligence Knowledge Base (`kb/`)
 
 This directory implements the governed RAG knowledge architecture specified in **SRS v3.0 Section 23**.
 

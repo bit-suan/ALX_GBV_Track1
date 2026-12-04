@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate Kelal Knowledge Base structure and governance invariants (SRS Section 23.8 & 23.10)."""
+"""Validate Kelela Knowledge Base structure and governance invariants (SRS Section 23.8 & 23.10)."""
 
 from __future__ import annotations
 

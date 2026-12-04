@@ -9,14 +9,14 @@ import { ConnectLayout } from "./connect/ConnectLayout";
 export function AppRoutes() {
   return (
     <Routes>
-      {/* Route Group 1: Kelal Access (anonymous, survivor-facing) */}
+      {/* Route Group 1: Kelela Access (anonymous, survivor-facing) */}
       <Route element={<AccessLayout />}>
         <Route path="/" element={<LandingPage />} />
         <Route path="/emergency" element={<EmergencyPage />} />
         <Route path="/ussd-simulator" element={<UssdSimulatorPage />} />
       </Route>
 
-      {/* Route Group 2: Kelal Connect (provider & programme admin boundary) */}
+      {/* Route Group 2: Kelela Connect (provider & programme admin boundary) */}
       <Route path="/connect" element={<ConnectLayout />}>
         <Route index element={<ConnectGatePage />} />
       </Route>

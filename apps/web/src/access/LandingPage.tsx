@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { StatusBadge } from "@kelal/ui";
+import { StatusBadge } from "@kelela/ui";
 import { SUPPORTED_LANGUAGES, type SupportedLanguage } from "../shared/i18n/languages";
 
 export function LandingPage() {
@@ -16,18 +16,18 @@ export function LandingPage() {
         Information and support on your terms
       </h1>
 
-      <section className="kelal-card" aria-labelledby="stage-heading">
+      <section className="kelela-card" aria-labelledby="stage-heading">
         <h2 id="stage-heading">Prototype status</h2>
         <p>
           <StatusBadge status="SIM" label="Prototype baseline — synthetic data only" />
         </p>
         <p>
-          Kelal helps you explore verified support options without creating an account or
-          reporting to anyone. Kelal does not guarantee acceptance, rescue, or emergency dispatch.
+          Kelela helps you explore verified support options without creating an account or
+          reporting to anyone. Kelela does not guarantee acceptance, rescue, or emergency dispatch.
         </p>
       </section>
 
-      <section className="kelal-card" aria-labelledby="language-heading">
+      <section className="kelela-card" aria-labelledby="language-heading">
         <h2 id="language-heading">Choose a language (session only)</h2>
         <p>
           Core safety text is marked as reviewed only after native-speaker and GBV-practitioner
@@ -38,8 +38,8 @@ export function LandingPage() {
             <button
               key={lang.code}
               type="button"
-              className={`kelal-btn ${
-                selectedLang === lang.code ? "kelal-btn--primary" : "kelal-btn--secondary"
+              className={`kelela-btn ${
+                selectedLang === lang.code ? "kelela-btn--primary" : "kelela-btn--secondary"
               }`}
               aria-pressed={selectedLang === lang.code}
               onClick={() => setSelectedLang(lang.code)}
@@ -51,7 +51,7 @@ export function LandingPage() {
         </div>
       </section>
 
-      <section className="kelal-card" aria-labelledby="paths-heading">
+      <section className="kelela-card" aria-labelledby="paths-heading">
         <h2 id="paths-heading">Where to start</h2>
         <ul>
           <li>

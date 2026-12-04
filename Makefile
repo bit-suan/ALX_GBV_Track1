@@ -1,7 +1,7 @@
 .PHONY: help setup dev-up dev-down test test-api test-web lint kb-check hygiene migrate
 
 help:
-	@echo "Kelal Monorepo Commands"
+	@echo "Kelela Monorepo Commands"
 	@echo "  make dev-up     Start local PostgreSQL (pgvector), FastAPI, and Vite via Docker Compose"
 	@echo "  make dev-down   Stop local Docker Compose stack"
 	@echo "  make test       Run all backend, frontend, KB, and hygiene checks"
@@ -23,9 +23,9 @@ test-api:
 	cd apps/api && uv run pytest
 
 test-web:
-	pnpm --filter @kelal/web typecheck
-	pnpm --filter @kelal/web test
-	pnpm --filter @kelal/web build
+	pnpm --filter @kelela/web typecheck
+	pnpm --filter @kelela/web test
+	pnpm --filter @kelela/web build
 
 lint:
 	cd apps/api && uv run ruff check .

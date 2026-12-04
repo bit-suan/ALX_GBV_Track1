@@ -15,4 +15,4 @@ COPY apps/web ./apps/web
 
 EXPOSE 5173
 
-CMD ["pnpm", "--filter", "@kelal/web", "dev", "--host", "0.0.0.0"]
+CMD ["pnpm", "--filter", "@kelela/web", "dev", "--host", "0.0.0.0"]

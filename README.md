@@ -1,13 +1,13 @@
-# Kelal
+# Kelela
 
 **From Seeking Help to Reaching Support, on Her Terms.**
 
-Kelal is a survivor-controlled gender-based violence (GBV) information-access and support-coordination platform designed for women and girls in Ethiopia. Built on **SRS v3.0**, it separates anonymous, static emergency access from optional, consent-scoped referrals and governed multilingual knowledge cards.
+Kelela is a survivor-controlled gender-based violence (GBV) information-access and support-coordination platform designed for women and girls in Ethiopia. Built on **SRS v3.0**, it separates anonymous, static emergency access from optional, consent-scoped referrals and governed multilingual knowledge cards.
 
 > **Important Scope & Safety Notice (Prototype Stage)**
 >
 > - This repository is currently in the **Hackathon Prototype** stage (`synthetic data only`).
-> - **Kelal does not** monitor, track, dispatch emergency services, or contact anyone on a user's behalf.
+> - **Kelela does not** monitor, track, dispatch emergency services, or contact anyone on a user's behalf.
 > - A referral is a survivor-approved request, never a guarantee of acceptance, rescue, or confidentiality.
 > - Real survivor narratives, police/clinical files, or NGO case-management records must **never** be committed to or processed by this prototype.
 
@@ -15,14 +15,14 @@ Kelal is a survivor-controlled gender-based violence (GBV) information-access an
 
 ## Architecture Overview
 
-Kelal is organised as three connected product layers inside a single monorepo:
+Kelela is organised as three connected product layers inside a single monorepo:
 
-1. **Kelal Access (`apps/web/src/access`)** — Mobile-first, anonymous survivor-facing web experience featuring discreet entry, a neutral page title, persistent **Get help now** and **Leave this page quickly** controls, four-language selection (`English`, `አማርኛ`, `Afaan Oromoo`, `ትግርኛ`), static emergency options independent of AI/database, and a clearly labelled USSD/SMS simulator (`SIM`).
-2. **Kelal Connect (`apps/web/src/connect` + `apps/api`)** — Provider and programme administrator workspace separated by a hard access boundary, backend-enforced purpose-specific consent (`FR-53`), a canonical 9-state referral state machine (`FR-54`–`FR-57`), organisation-level isolation (`NFR-15`), and narrative-free audit logging (`FR-21`).
-3. **Kelal Intelligence (`kb/` + `apps/api/app/intelligence`)** — Governed knowledge base (`00_registry` through `60_release`), deterministic emergency-keyword routing (`FR-07`), identifier stripping (`FR-52`), and a strict cards-first output validator (`FR-50`).
+1. **Kelela Access (`apps/web/src/access`)** — Mobile-first, anonymous survivor-facing web experience featuring discreet entry, a neutral page title, persistent **Get help now** and **Leave this page quickly** controls, four-language selection (`English`, `አማርኛ`, `Afaan Oromoo`, `ትግርኛ`), static emergency options independent of AI/database, and a clearly labelled USSD/SMS simulator (`SIM`).
+2. **Kelela Connect (`apps/web/src/connect` + `apps/api`)** — Provider and programme administrator workspace separated by a hard access boundary, backend-enforced purpose-specific consent (`FR-53`), a canonical 9-state referral state machine (`FR-54`–`FR-57`), organisation-level isolation (`NFR-15`), and narrative-free audit logging (`FR-21`).
+3. **Kelela Intelligence (`kb/` + `apps/api/app/intelligence`)** — Governed knowledge base (`00_registry` through `60_release`), deterministic emergency-keyword routing (`FR-07`), identifier stripping (`FR-52`), and a strict cards-first output validator (`FR-50`).
 
 ```text
-kelal/
+kelela/
 ├── .github/
 │   ├── workflows/
 │   │   ├── ci.yml                # Backend, Frontend, KB validation, Hygiene, Docker Compose config
@@ -90,8 +90,8 @@ Never commit `.env` files or place real keys/PII inside any repository file.
 docker compose up --build
 ```
 
-- **Kelal Access / Web:** http://localhost:5173
-- **Kelal API (OpenAPI docs):** http://localhost:8000/docs
+- **Kelela Access / Web:** http://localhost:5173
+- **Kelela API (OpenAPI docs):** http://localhost:8000/docs
 - **PostgreSQL (`pgvector:pg16`):** `127.0.0.1:5432`
 
 ### 3. Run Locally Without Docker
@@ -157,4 +157,4 @@ GitHub Actions workflows in [`.github/workflows/`](file:///c:/Users/hp/Documents
 
 ## Status
 
-Aligned to **Kelal SRS Version 3.0** (Draft for team review, 3 December 2026) — BRUH-Enat Women's Tech Innovation Hackathon 2026, Track 1.
+Aligned to **Kelela SRS Version 3.0** (Draft for team review, 3 December 2026) — BRUH-Enat Women's Tech Innovation Hackathon 2026, Track 1.

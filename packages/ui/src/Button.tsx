@@ -20,7 +20,7 @@ export function AccessibleButton({
   return (
     <button
       type={type}
-      className={`kelal-btn kelal-btn--${variant} ${className}`.trim()}
+      className={`kelela-btn kelela-btn--${variant} ${className}`.trim()}
       {...rest}
     >
       {children}

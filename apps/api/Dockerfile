@@ -14,8 +14,8 @@ COPY alembic.ini ./
 COPY alembic ./alembic
 COPY app ./app
 
-RUN useradd --create-home --shell /bin/bash kelal
-USER kelal
+RUN useradd --create-home --shell /bin/bash kelela
+USER kelela
 
 EXPOSE 8000
 

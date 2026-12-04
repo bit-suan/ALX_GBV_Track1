@@ -10,13 +10,13 @@ def health_check() -> dict[str, object]:
     settings = get_settings()
     return {
         "status": "ok",
-        "environment": settings.kelal_env,
-        "synthetic_mode": settings.kelal_synthetic_mode,
+        "environment": settings.kelela_env,
+        "synthetic_mode": settings.kelela_synthetic_mode,
         "ai_provider": settings.ai_provider,
         "layers": {
-            "kelal_access_emergency_static": "IMPL",
-            "kelal_connect_state_machine": "IMPL",
-            "kelal_intelligence_safety_rules": "IMPL",
+            "kelela_access_emergency_static": "IMPL",
+            "kelela_connect_state_machine": "IMPL",
+            "kelela_intelligence_safety_rules": "IMPL",
             "database_persistence_workflows": "FUT",
         },
     }

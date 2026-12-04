@@ -13,7 +13,7 @@ importers:
 
   apps/web:
     dependencies:
-      '@kelal/ui':
+      '@kelela/ui':
         specifier: workspace:*
         version: link:../../packages/ui
       '@tanstack/react-query':

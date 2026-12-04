@@ -9,15 +9,15 @@ from app.core.logging import configure_logging
 
 
 def create_app() -> FastAPI:
-    """Construct the Kelal FastAPI application with security and privacy headers."""
+    """Construct the Kelela FastAPI application with security and privacy headers."""
     configure_logging()
     settings = get_settings()
 
     app = FastAPI(
-        title="Kelal Platform API",
+        title="Kelela Platform API",
         version="0.1.0",
         description=(
-            "Shared backend for Kelal Access, Kelal Connect, and Kelal Intelligence "
+            "Shared backend for Kelela Access, Kelela Connect, and Kelela Intelligence "
             "(SRS v3.0 prototype baseline — synthetic data only)."
         ),
     )

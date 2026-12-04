@@ -1,12 +1,12 @@
-import { StatusBadge } from "@kelal/ui";
+import { StatusBadge } from "@kelela/ui";
 
 export function ConnectGatePage() {
   return (
     <>
       <h1 id="page-heading" tabIndex={-1}>
-        Kelal Connect Workspace
+        Kelela Connect Workspace
       </h1>
-      <section className="kelal-card" aria-labelledby="connect-boundary-heading">
+      <section className="kelela-card" aria-labelledby="connect-boundary-heading">
         <h2 id="connect-boundary-heading">Isolated provider and administrator boundary</h2>
         <p>
           <StatusBadge status="FUT" label="Authentication & inbox workflows scheduled next" />
