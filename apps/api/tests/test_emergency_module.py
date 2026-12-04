@@ -1,7 +1,8 @@
 from datetime import date
 
-from app.domain.emergency_data import get_active_emergency_contacts
 from fastapi.testclient import TestClient
+
+from app.domain.emergency_data import get_active_emergency_contacts
 
 
 def test_emergency_endpoint_works_without_db_or_ai(client: TestClient) -> None:
